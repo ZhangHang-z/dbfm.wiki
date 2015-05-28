@@ -1,5 +1,5 @@
 
-原文来自： `https://github.com/zonyitoo/doubanfm-qt/wiki/%E8%B1%86%E7%93%A3FM-API`
+原文： `https://github.com/zonyitoo/doubanfm-qt/wiki/%E8%B1%86%E7%93%A3FM-API`
 
 * 豆瓣并没有开放 douban.fm 的API
 
